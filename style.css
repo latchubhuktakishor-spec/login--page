@@ -1,0 +1,33 @@
+.body{
+    display:flex;
+    justify-content:center;
+    align-items: center;
+}
+.main{
+    height:600px;
+    width:500px;
+    background-color:rgb(220, 215, 215);
+    border-radius:30px;
+}
+.logo{
+    height:40px;
+    width:40px;
+    background-color: blue;
+    display:grid;
+    
+    
+
+    
+}
+.div1{
+    height:10px;
+    
+    background-color: white;
+}
+.div2{
+    height:15px;
+    
+    background-color:rgb(241, 237, 237);
+
+}
+
